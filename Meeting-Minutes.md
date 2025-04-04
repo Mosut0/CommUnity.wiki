@@ -3,7 +3,7 @@
 **Schedule:** Biweekly, starting Jan 24  
 **Dates:** Jan 24, Feb 7, Feb 21, Mar 6, Mar 20
 
-### Client Meeting #1 – Jan 24, 2025
+## Client Meeting #1 – Jan 24, 2025
 * Introduced team and stakeholder.
 * Client presented the Community app idea and we discussed potential features.
 * Stakeholder liked the lost & found and hazard reporting concepts.
