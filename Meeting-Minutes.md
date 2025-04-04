@@ -3,7 +3,7 @@
 **Schedule:** Biweekly, starting Jan 24  
 **Dates:** Jan 24, Feb 7, Feb 21, Mar 6, Mar 20
 
-## Client Meeting #1 – Jan 24, 2025
+# Client Meeting #1 – Jan 24, 2025
 * Introduced team and stakeholder.
 * Client presented the Community app idea and we discussed potential features.
 * Stakeholder liked the lost & found and hazard reporting concepts.
@@ -24,7 +24,6 @@
 * Demoed Hazard Reporting and start of Events tab.
 * Stakeholder liked pin-based interaction and suggested severity levels and UI polish.
 * Action: Finalize event reporting, add filtering radius.
-* (Matches: Added Events Tab, created event form, Added Radius Distance Filtering)
 
 ## Client Meeting #5 – Mar 20, 2025
 * Final demo walkthrough including Lost & Found, Hazards, and Events.
