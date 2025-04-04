@@ -50,17 +50,12 @@
 * Action: Implement testing (Jest), code comments, backend structure.
 * (Matches commits: Sign in, Create DB Tables, Test Cases for API Endpoints)
 
-## TA Meeting #3 – Mar 6, 2025
+## TA Meeting #3 – Mar 7, 2025
 * Demoed most core features including real-time pins.
 * TA emphasized adding a radius filter and CI/CD.
 * Action: Refactor backend, integrate pipelines, improve UI/UX.
 * (Matches commits: Added Radius Distance Filtering, upgrade to Node v18, Implemented geolocation, Implemented CI/CD)
 
-## TA Meeting #4 – Mar 27, 2025
-* Final presentation feedback and code review.
-* TA reviewed documentation, test coverage, and deployment.
-* Action: Polish UI, finalize wiki and README.
-* (Matches commits: Create SECURITY.md, fix type-check, added code comments, Final cleanup)
 
 # Team Meeting Minutes
 
