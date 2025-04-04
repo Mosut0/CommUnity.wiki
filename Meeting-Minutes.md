@@ -53,7 +53,7 @@
 ## TA Meeting #2 – Feb 14, 2025
 * Walked through fully functional user authentication using Supabase.
 * Discussed backend table structure and how reports were being stored and retrieved.
-* TA recommended implementing a testing plan early using Jest and ensuring consistent code documentation.
+* TA recommended implementing a testing plan early and ensuring consistent code documentation.
 * Action: Begin test cases for core API functions and add comments to improve code readability.
 
 ## TA Meeting #3 – Mar 7, 2025 (Code Review)
@@ -63,11 +63,6 @@
 * Received feedback to update the wiki with testing and usage documentation.
 * Action: Improve documentation, finalize features, and prepare final presentation slides.
 
-## TA Meeting #4 – Mar 27, 2025
-* Shared completed project with all core features demoed.
-* TA reviewed live version and gave feedback on app polish and user flow.
-* Discussed presentation outline and emphasized highlighting how Community stands out from existing apps.
-* Action: Finalize README, polish UI, and ensure all project documentation is complete.
 
 ---
 
