@@ -38,9 +38,10 @@
 **Dates:** Jan 24, Feb 14, Mar 6, Mar 27
 
 ## TA Meeting #1 – Jan 24, 2025
-* Presented initial idea and technical direction.
-* TA approved using Expo and Supabase.
-* Advised team constantly update wiki and maintain weekly progress.
+* Presented initial idea, requirements, and technical direction.
+* TA advised us to begin implementation as soon as possible.
+* Also advised team to constantly update wiki and maintain weekly progress.
+* Action: Set up react native expo project and pushed to GitHub
 
 ## TA Meeting #2 – Feb 14, 2025
 * Walkthrough of working Sign In/Sign Up and database setup.
@@ -63,27 +64,22 @@
 ## Team Meeting #1 – Jan 24, 2025
 * Assigned roles and set up project board.
 * Initialized GitHub repo and Supabase instance.
-* (Matches commits: Initial commit, Update README.md, Add WIKI to README.md)
 
 ## Team Meeting #2 – Feb 7, 2025
 * Completed Sign In/Sign Up.
 * Started building Lost & Found and connecting it to Supabase.
-* (Matches commits: Complete Sign in, feat: implemented lost and found)
 
 ## Team Meeting #3 – Feb 21, 2025
 * Lost & Found complete with map pinning.
 * Began work on Hazard Reporting.
 * Discussed CI/CD, radius filtering, and image support.
-* (Matches commits: Implemented forms, Optional picture upload, geolocation)
 
 ## Team Meeting #4 – Mar 6, 2025
 * Hazard and Event pins functional.
 * Added categories and filtering.
 * Implemented comments and refined navigation.
-* (Matches commits: Added Comments, Event Tab, Test cases, workflow fix)
 
 ## Team Meeting #5 – Mar 20, 2025
 * Final feature polish, integrated radius filter.
 * Added forums button and account settings.
 * Focused on documentation, testing, and preparing the final presentation.
-* (Matches commits: Account Setting, Forums Button, Radius Filtering, final testing)
