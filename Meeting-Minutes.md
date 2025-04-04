@@ -6,55 +6,70 @@
 ## Client Meeting #1 – Jan 24, 2025
 * Introduced team and stakeholder.
 * Client presented the Community app idea and we discussed potential features.
-* Stakeholder liked the lost & found and hazard reporting concepts.
+* Explored use cases: Lost & Found, hazard reporting, and local events.
+* Stakeholder liked the idea of map-based pins and real-time updates.
 * MVP defined: Lost & Found, Hazard Reporting, Event Sharing via map pins.
-* Action: Team to begin database planning and project setup.
+* Action: Team to begin database schema planning and setup basic project infrastructure on GitHub.
 
 ## Client Meeting #2 – Feb 7, 2025
-* Showed wireframes and project structure.
-* Stakeholder reviewed planned features and encouraged a minimal, working prototype.
-* Action: Begin Sign In/Sign Up and database table creation.
+* Presented early-stage wireframes and proposed navigation flow.
+* Stakeholder reviewed planned features and encouraged starting with a minimal, functional version.
+* Demonstrated working user authentication using Expo and Supabase.
+* Discussed backend simplification by removing Node.js and focusing fully on Supabase services.
+* Action: Finalize database tables, continue frontend integration for user auth and report submission.
 
 ## Client Meeting #3 – Feb 21, 2025
-* Demoed Lost & Found form and map pin functionality.
-* Stakeholder requested image upload and filtering capabilities.
-* Action: Begin hazard reporting and optional media handling.
+* Demoed the Lost & Found form and successful pin placement on the map.
+* Stakeholder was impressed with progress; requested adding image upload and categorization.
+* Reviewed early mobile layout and responsiveness.
+* Action: Add Supabase image storage, integrate category filters, and begin hazard reporting module.
 
 ## Client Meeting #4 – Mar 6, 2025
-* Demoed Hazard Reporting and start of Events tab.
-* Stakeholder liked pin-based interaction and suggested severity levels and UI polish.
-* Action: Finalize event reporting, add filtering radius.
+* Demoed the Hazard Reporting feature with severity levels.
+* Walked through the newly implemented Events tab and discussed user flow for event creation.
+* Stakeholder requested improvements to icon visibility and filtering radius.
+* Action: Finalize events feature, polish pin icons, and implement distance-based filtering.
 
 ## Client Meeting #5 – Mar 20, 2025
-* Final demo walkthrough including Lost & Found, Hazards, and Events.
-* Stakeholder approved current version for presentation.
-* Action: Final code cleanup, prepare for pitch and submission.
+* Final walkthrough of all core features: Lost & Found, Hazard Reporting, and Event Pins.
+* Radius filter and optional image uploads were demonstrated.
+* Stakeholder approved the current version for final presentation and submission.
+* Action: Perform code cleanup, finalize documentation, and prepare presentation/demo.
 
-
+---
 
 # TA Meeting Minutes
 
 **Schedule:** Every 3 weeks, starting Jan 24  
-**Dates:** Jan 24, Feb 14, Mar 6, Mar 27
+**Dates:** Jan 24, Feb 14, Mar 7, Mar 27
 
 ## TA Meeting #1 – Jan 24, 2025
-* Presented initial idea, requirements, and technical direction.
-* TA advised us to begin implementation as soon as possible.
-* Also advised team to constantly update wiki and maintain weekly progress.
-* Action: Set up react native expo project and pushed to GitHub
+* Presented initial project idea, user stories, and target use cases.
+* TA advised focusing on building the MVP early and iterating.
+* Approved tech stack: React Native (Expo) and Supabase.
+* Emphasized importance of documenting weekly progress in the project wiki.
+* Action: Set up Expo project, initialize GitHub repository, and begin basic page structure.
 
 ## TA Meeting #2 – Feb 14, 2025
-* Walkthrough of working Sign In/Sign Up and database setup.
-* TA recommended testing strategy and documentation practices.
-* Action: Implement testing (Jest), code comments, backend structure.
+* Walked through fully functional user authentication using Supabase.
+* Discussed backend table structure and how reports were being stored and retrieved.
+* TA recommended implementing a testing plan early using Jest and ensuring consistent code documentation.
+* Action: Begin test cases for core API functions and add comments to improve code readability.
 
-## TA Meeting #3 – Mar 7, 2025 (code-review)
-* Went over code bade to show code is clean, well-documented with necessary comments
-* TA's liked integrated pipelines will all the different checks
-* Demoed most core features including real-time pins
-* Feedback to update wiki and prepare for presentation
+## TA Meeting #3 – Mar 7, 2025 (Code Review)
+* Presented real-time pin interaction on the map for all report types.
+* TA reviewed the codebase, confirming it was well-structured and readable.
+* Pipelines demonstrated using GitHub Actions for CI/CD, including linting, Expo Doctor, and type checking.
+* Received feedback to update the wiki with testing and usage documentation.
+* Action: Improve documentation, finalize features, and prepare final presentation slides.
 
+## TA Meeting #4 – Mar 27, 2025
+* Shared completed project with all core features demoed.
+* TA reviewed live version and gave feedback on app polish and user flow.
+* Discussed presentation outline and emphasized highlighting how Community stands out from existing apps.
+* Action: Finalize README, polish UI, and ensure all project documentation is complete.
 
+---
 
 # Team Meeting Minutes
 
@@ -62,24 +77,32 @@
 **Dates:** Jan 24, Feb 7, Feb 21, Mar 6, Mar 20
 
 ## Team Meeting #1 – Jan 24, 2025
-* Assigned roles and set up project board.
-* Initialized GitHub repo and Supabase instance.
+* Assigned technical roles: frontend, backend, DevOps, and documentation.
+* Set up GitHub repository and project board.
+* Chose Supabase as backend and initialized Expo React Native project.
+* Action: Begin scaffolding UI and connect Expo to Supabase project.
 
 ## Team Meeting #2 – Feb 7, 2025
-* Completed Sign In/Sign Up.
-* Started building Lost & Found and connecting it to Supabase.
+* Finalized Sign In and Sign Up flows using Supabase Auth.
+* Created initial database tables: users, reports, and media.
+* Implemented secure login and tested basic authentication flow.
+* Action: Connect map component to reports and implement Lost & Found feature.
 
 ## Team Meeting #3 – Feb 21, 2025
-* Lost & Found complete with map pinning.
-* Began work on Hazard Reporting.
-* Discussed CI/CD, radius filtering, and image support.
+* Completed Lost & Found feature with pin placement and dynamic loading.
+* Added optional image upload using Supabase Storage.
+* Began Hazard Reporting module and defined icon types for various hazard levels.
+* Action: Add filtering capability for report types and integrate geolocation.
 
 ## Team Meeting #4 – Mar 6, 2025
-* Hazard and Event pins functional.
-* Added categories and filtering.
-* Implemented comments and refined navigation.
+* Hazard and Event pins fully functional and stored in Supabase.
+* Integrated radius distance filtering for nearby reports.
+* Implemented forums page button, comments on pins, and account settings screen.
+* Action: Finalize UI styling, polish UX, and write test cases for endpoints.
 
 ## Team Meeting #5 – Mar 20, 2025
-* Final feature polish, integrated radius filter.
-* Added forums button and account settings.
-* Focused on documentation, testing, and preparing the final presentation.
+* Completed testing and bug fixes for all major features.
+* Final integration of forum navigation, pin filters, and image uploads.
+* Focused on preparing pitch deck, finalizing README and code comments.
+* Action: Merge final pull requests, run CI/CD pipeline checks, and prepare for submission.
+
