@@ -5,7 +5,7 @@
 
 ## Client Meeting #1 – Jan 24, 2025
 * Introduced team and stakeholder.
-* Presented the Community app idea.
+* Client presented the Community app idea and we discussed potential features.
 * Stakeholder liked the lost & found and hazard reporting concepts.
 * MVP defined: Lost & Found, Hazard Reporting, Event Sharing via map pins.
 * Action: Team to begin database planning and project setup.
@@ -14,13 +14,11 @@
 * Showed wireframes and project structure.
 * Stakeholder reviewed planned features and encouraged a minimal, working prototype.
 * Action: Begin Sign In/Sign Up and database table creation.
-* (Matches commits: Complete Sign in and Sign up, Create Database Tables)
 
 ## Client Meeting #3 – Feb 21, 2025
 * Demoed Lost & Found form and map pin functionality.
 * Stakeholder requested image upload and filtering capabilities.
 * Action: Begin hazard reporting and optional media handling.
-* (Matches commits: feat: implemented lost and found, Implemented forms, picture upload)
 
 ## Client Meeting #4 – Mar 6, 2025
 * Demoed Hazard Reporting and start of Events tab.
@@ -41,20 +39,18 @@
 ## TA Meeting #1 – Jan 24, 2025
 * Presented initial idea and technical direction.
 * TA approved using Expo and Supabase.
-* Advised team to plan for CI/CD integration and maintain weekly progress.
-* (Initial commits: README.md, Project setup)
+* Advised team constantly update wiki and maintain weekly progress.
 
 ## TA Meeting #2 – Feb 14, 2025
 * Walkthrough of working Sign In/Sign Up and database setup.
 * TA recommended testing strategy and documentation practices.
 * Action: Implement testing (Jest), code comments, backend structure.
-* (Matches commits: Sign in, Create DB Tables, Test Cases for API Endpoints)
 
-## TA Meeting #3 – Mar 7, 2025
-* Demoed most core features including real-time pins.
-* TA emphasized adding a radius filter and CI/CD.
-* Action: Refactor backend, integrate pipelines, improve UI/UX.
-* (Matches commits: Added Radius Distance Filtering, upgrade to Node v18, Implemented geolocation, Implemented CI/CD)
+## TA Meeting #3 – Mar 7, 2025 (code-review)
+* Went over code bade to show code is clean, well-documented with necessary comments
+* TA's liked integrated pipelines will all the different checks
+* Demoed most core features including real-time pins
+* Feedback to update wiki and prepare for presentation
 
 
 # Team Meeting Minutes
