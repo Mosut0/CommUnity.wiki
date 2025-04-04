@@ -31,6 +31,8 @@
 * Stakeholder approved current version for presentation.
 * Action: Final code cleanup, prepare for pitch and submission.
 
+
+
 # TA Meeting Minutes
 
 **Schedule:** Every 3 weeks, starting Jan 24  
@@ -51,6 +53,7 @@
 * TA's liked integrated pipelines will all the different checks
 * Demoed most core features including real-time pins
 * Feedback to update wiki and prepare for presentation
+
 
 
 # Team Meeting Minutes
