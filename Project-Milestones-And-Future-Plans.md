@@ -1,5 +1,3 @@
-# Project Milestones And Future Plans
-
 ## Semester 1 Milestones
 
 In the first semester, we made significant strides towards completing the application and achieved everything we had planned. The following milestones were achieved:
