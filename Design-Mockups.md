@@ -32,12 +32,6 @@ The updated designs significantly improve usability and functionality. The inter
 - Support both **map-based** and **list-based** exploration
 - Provide **real-time, context-aware** updates
 
-### Color Codes:
-- 🔵 Blue = Lost Item  
-- 🔴 Red = Hazard  
-- 🟢 Green = Event  
-- 🟣 Purple = Found Item  
-
 ### UX Principles Applied:
 - **Clarity**: Emphasize critical information with color, icons, and spacing
 - **Responsiveness**: Optimized for mobile responsiveness and touch actions
