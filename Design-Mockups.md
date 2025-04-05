@@ -27,12 +27,12 @@ The updated designs significantly improve usability and functionality. The inter
 
 ## Design Considerations
 
-### Goals:
+### Goals
 - Simplify user interactions with intuitive layouts
 - Support both **map-based** and **list-based** exploration
 - Provide **real-time, context-aware** updates
 
-### UX Principles Applied:
+### UX Principles Applied
 - **Clarity**: Emphasize critical information with color, icons, and spacing
 - **Responsiveness**: Optimized for mobile responsiveness and touch actions
 - **Accessibility**: Contrast-compliant designs for light/dark modes
