@@ -8,7 +8,7 @@ This page outlines the visual design evolution of the **CommUnity** mobile appli
 
 These initial mockups focused on basic map interaction, using dark and light themes. While minimalist, they helped validate early user feedback around map clarity and marker visibility.
 
-![Old Mockups](https://ibb.co/4gjJwPPk)
+![image](https://github.com/user-attachments/assets/3355eea9-d634-4b6c-86a6-3cdff0acfc7c)
 
 ---
 
@@ -21,7 +21,7 @@ The updated designs significantly improve usability and functionality. The inter
 - **Item Cards** with timestamps and distances
 - **Interactive Map with active pins**
 
-![current mockups](https://ibb.co/q3qS0Khz)
+![image](https://github.com/user-attachments/assets/e5c8a099-cf98-468b-8219-090592f41a7e)
 
 ---
 
