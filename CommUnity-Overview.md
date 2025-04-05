@@ -17,10 +17,10 @@ The application will be developed using **React Native** for cross-platform mobi
 | Name                  | Role                  | Email                                  | Affiliation                            |
 |-----------------------|------------------------|----------------------------------------|----------------------------------------|
 | **Shrenil Patel**     | Customer & Stakeholder | [patel.shrenil@gmail.com](mailto:patel.shrenil@gmail.com) | University of Waterloo Software Engineering Alumni |
-| **Mostafa Yassine**   | ???                    | [myass025@uottawa.ca](mailto:myass025@uottawa.ca) | University of Ottawa                   |
-| **Vivek Bhandari**    | ???                    | [vbhan095@uottawa.ca](mailto:vbhan095@uottawa.ca) | University of Ottawa                   |
-| **Teddy-Michael Sannan** | ???                | [tsann010@uottawa.ca](mailto:tsann010@uottawa.ca) | University of Ottawa                   |
-| **Jonathan Colasante** | ???                   | [jcola037@uottawa.ca](mailto:jcola037@uottawa.ca) | University of Ottawa                   |
+| **Mostafa Yassine**   | UI/UX Engineer                    | [myass025@uottawa.ca](mailto:myass025@uottawa.ca) | University of Ottawa                   |
+| **Vivek Bhandari**    | CI/CD Engineer                    | [vbhan095@uottawa.ca](mailto:vbhan095@uottawa.ca) | University of Ottawa                   |
+| **Teddy-Michael Sannan** | Software Developer                | [tsann010@uottawa.ca](mailto:tsann010@uottawa.ca) | University of Ottawa                   |
+| **Jonathan Colasante** | Software Developer                   | [jcola037@uottawa.ca](mailto:jcola037@uottawa.ca) | University of Ottawa                   |
 
 ---
 
