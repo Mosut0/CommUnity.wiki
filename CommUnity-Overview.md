@@ -46,28 +46,66 @@ The application will be developed using **React Native** for cross-platform mobi
 
 ---
 
-## Expected/Anticipated Architecture
+## High-Level Requirements
+
+### Functional Requirements
+
+- **Interactive Map**  
+  Users can view, search, and interact with location-based reports and alerts.
+
+- **Lost & Found System**  
+  Allows users to report and browse lost/found items in the area.
+
+- **Hazard Reporting**  
+  Users can report and flag environmental hazards or local dangers.
+
+- **Event Management**  
+  Support for sharing and discovering local events with location tagging.
+
+### Non-Functional Requirements
+
+- **Real-Time Updates**  
+  Data synchronization using WebSockets or Supabase’s real-time features.
+
+- **Data Storage**  
+  Efficient and secure storage of user-generated content.
+
+- **Security**  
+  Includes encrypted user data, secure authentication, and authorization.
+
+- **Scalability**  
+  Backend and infrastructure are cloud-hosted and horizontally scalable.
+
+---
+
+## Technical Architecture
 
 ### Frontend
 
-- **React Native** for cross-platform mobile development.
+- **React Native** using the **Expo Framework**
+- **React Native Maps API** for geolocation and interactive mapping
 
-### Backend
+### Backend & Database
 
-- **Django** or **Node.js** for business logic and API services.
-- **PostgreSQL** for relational database management.
+- **Supabase** (Open-source Firebase alternative)  
+  - PostgreSQL for relational data  
+  - Auth Module for secure user authentication  
+  - Storage Module for file uploads (e.g. images of lost items)
 
-### Real-Time Communication
+### CI/CD & Testing
 
-- **WebSockets** or **Firebase**
+- **GitHub Actions**  
+  - Automated Linting  
+  - Type Checking  
+  - Expo Doctor (environment diagnostics)
+- **Jest** for unit testing
+- **Detox** for end-to-end testing
+- **React Native Testing Library** for component-level tests
 
-### Geolocation Features
+### Hosting & Deployment
 
-- **Google Maps API** or **Mapbox**
-
-### Hosting & Scalability
-
-- **AWS** or **Google Cloud services**
+- **Expo Go** for quick previewing and testing
+- **EAS Build** for generating installable apps (iOS/Android)# ## ### 
 
 ---
 
