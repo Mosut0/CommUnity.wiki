@@ -1,6 +1,3 @@
-Welcome to the CommUnity wiki!
-
-
 # CommUnity Project Overview
 
 **CommUnity** is a crowd-powered mobile application designed to provide users with real-time, local information. It fosters safety, convenience, and community engagement by enabling collaboration to solve everyday problems and stay informed about the local environment.
