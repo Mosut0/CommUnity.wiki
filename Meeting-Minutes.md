@@ -1,7 +1,7 @@
 # Client Meeting Minutes
 
-**Schedule:** Biweekly, starting Jan 24  
-**Dates:** Jan 24, Feb 7, Feb 21, Mar 6, Mar 20
+**Schedule:** Biweekly, starting Jan 24 \
+**Dates:** Jan 24, Feb 7, Feb 21, Mar 6, Mar 20 \
 **Length:** Each meeting is ~30 minutes
 
 ## Client Meeting #1 – Jan 24, 2025
@@ -41,8 +41,8 @@
 
 # TA Meeting Minutes
 
-**Schedule:** Every 3 weeks, starting Jan 24  
-**Dates:** Jan 24, Feb 14, Mar 7
+**Schedule:** Every 3 weeks, starting Jan 24 \
+**Dates:** Jan 24, Feb 14, Mar 7 \
 **Length:** Each meeting is ~30 minutes
 
 ## TA Meeting #1 – Jan 24, 2025
@@ -69,8 +69,8 @@
 
 # Team Meeting Minutes
 
-**Schedule:** Biweekly, starting Jan 24  
-**Dates:** Jan 24, Feb 7, Feb 21, Mar 6, Mar 20
+**Schedule:** Biweekly, starting Jan 24 \
+**Dates:** Jan 24, Feb 7, Feb 21, Mar 6, Mar 20 \
 **Length:** Each meeting is ~30 minutes
 
 ## Team Meeting #1 – Jan 24, 2025
