@@ -109,39 +109,6 @@ The application will be developed using **React Native** for cross-platform mobi
 
 ---
 
-## Anticipated Risks
-
-### Engineering Challenges
-
-- Handling real-time updates for a large number of concurrent users.
-- Ensuring seamless integration of geolocation features.
-- Maintaining cross-platform compatibility and responsiveness.
-
-### Mitigation Strategies
-
-- Use caching and efficient database indexing.
-- Employ load balancers and horizontal scaling on AWS/Google Cloud.
-- Conduct rigorous testing on multiple device types and OS versions.
-
----
-
-## Legal and Social Issues
-
-### Data Privacy
-
-- Ensure user data complies with local and international privacy laws (e.g., GDPR, PIPEDA).
-- Implement encryption for sensitive data.
-
-### Liability
-
-- Provide disclaimers to limit responsibility for incorrect or outdated user-reported information.
-
-### Social Impact
-
-- Promote constructive use of the platform to avoid misinformation or harassment.
-
----
-
 ## Initial Plans for First Release and Tool Setup
 
 ### Development Roadmap
