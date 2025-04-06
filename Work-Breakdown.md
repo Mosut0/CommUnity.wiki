@@ -1,4 +1,3 @@
-# CommUnity Work Distribution & Issues
 ## Team Contributions and Time Spent
 
 | Team Member | Contributions | Estimated Time Spent |
