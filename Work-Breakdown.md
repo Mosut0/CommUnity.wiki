@@ -6,7 +6,7 @@
 | Mostafa Yassine | Created Lost and Found form (COM-43), implemented picture upload feature (COM-60), developed Event form (COM-46), and contributed to Event tab navigation (COM-61). | ~160 hours |
 | Vivek Bhandari | Developed API endpoints for Lost and Found (COM-59), Hazards (COM-42), and Events (COM-45). Helped with unit testing backend APIs (COM-29). | ~160 hours |
 | Teddy-Michael Sannan | Designed and implemented Hazard form (COM-44), integrated geolocation for mapping reports (COM-17), added pins to the map (COM-66), and contributed to navigation buttons (COM-47). | ~160 hours |
-| Teddy-Michael Sannan | Wrote unit tests for backend API endpoints (COM-29), helped implement geolocation services (COM-17), added an Event tab button to the homepage (COM-61), and created navigation buttons (COM-47). | ~160 hours |
+| Jonathan Colasante | Wrote unit tests for backend API endpoints (COM-29), helped implement geolocation services (COM-17), added an Event tab button to the homepage (COM-61), and created navigation buttons (COM-47). | ~160 hours |
 
 ---
 
