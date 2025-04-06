@@ -2,6 +2,7 @@
 
 **Schedule:** Biweekly, starting Jan 24  
 **Dates:** Jan 24, Feb 7, Feb 21, Mar 6, Mar 20
+**Length:** Each meeting is ~30 minutes
 
 ## Client Meeting #1 – Jan 24, 2025
 * Introduced team and stakeholder.
@@ -41,7 +42,8 @@
 # TA Meeting Minutes
 
 **Schedule:** Every 3 weeks, starting Jan 24  
-**Dates:** Jan 24, Feb 14, Mar 7, Mar 27
+**Dates:** Jan 24, Feb 14, Mar 7
+**Length:** Each meeting is ~30 minutes
 
 ## TA Meeting #1 – Jan 24, 2025
 * Presented initial project idea, user stories, and target use cases.
@@ -63,13 +65,13 @@
 * Received feedback to update the wiki with testing and usage documentation.
 * Action: Improve documentation, finalize features, and prepare final presentation slides.
 
-
 ---
 
 # Team Meeting Minutes
 
 **Schedule:** Biweekly, starting Jan 24  
 **Dates:** Jan 24, Feb 7, Feb 21, Mar 6, Mar 20
+**Length:** Each meeting is ~30 minutes
 
 ## Team Meeting #1 – Jan 24, 2025
 * Assigned technical roles: frontend, backend, DevOps, and documentation.
@@ -100,4 +102,3 @@
 * Final integration of forum navigation, pin filters, and image uploads.
 * Focused on preparing pitch deck, finalizing README and code comments.
 * Action: Merge final pull requests, run CI/CD pipeline checks, and prepare for submission.
-
