@@ -37,6 +37,11 @@
 * Stakeholder approved the current version for final presentation and submission.
 * Action: Perform code cleanup, finalize documentation, and prepare presentation/demo.
 
+## Client Meeting #6 – September 8th, 2025
+* Talking about gaols for final semester
+* Discussion around scalability (spread out pins)
+* Action: Really focus on UI, make it consistent and user friendly
+
 ---
 
 # TA Meeting Minutes
@@ -102,3 +107,8 @@
 * Final integration of forum navigation, pin filters, and image uploads.
 * Focused on preparing pitch deck, finalizing README and code comments.
 * Action: Merge final pull requests, run CI/CD pipeline checks, and prepare for submission.
+
+## Team Meeting #6 – Sep 5th, 2025
+* Have to fix app (new expo version)
+* Update UI to be more modern and consistent 
+* Make the app feel more branded (sign up page)
