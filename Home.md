@@ -114,15 +114,14 @@ The application will be developed using **React Native** for cross-platform mobi
 ### Development Roadmap
 
 - **Milestone 1**: Develop a prototype with basic features (user login, lost item reporting, and geolocation).
-- **Milestone 2**: Implement real-time communication and emergency alert features.
-- **Milestone 3**: Conduct extensive user testing and refine the UI/UX.
+- **Milestone 2**: Implement real-time communication and emergency alert features (Notifications).
+- **Milestone 3**: Conduct user testing and refine the UI/UX.
 
 ### Tool Setup
 
 - **Version Control**: GitHub
 - **Project Management**: Jira
 - **CI/CD**: GitHub Actions
-- **Monitoring**: Google Analytics and AWS CloudWatch
 
 ### First Release Goals
 
