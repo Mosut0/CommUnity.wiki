@@ -42,6 +42,25 @@
 * Discussion around scalability (spread out pins)
 * Action: Really focus on UI, make it consistent and user friendly
 
+## Client Meeting #7 – Sep 22, 2025
+* Presented major UI overhaul: new sign-up, forms, and settings pages (COM-73, COM-79).
+* Client appreciated the consistent color scheme and layout improvements.
+* Discussed integrating distance unit preferences and conversion options.
+* Action: Continue polishing user experience and update map icons for better visibility.
+
+## Client Meeting #8 – Oct 6, 2025
+* Demonstrated authentication flow improvements and welcome screen.
+* Showed progress on enhanced color consistency and theme file (COM-80, COM-81).
+* Client emphasized onboarding clarity and branding tone.
+* Action: Add tooltips or brief onboarding steps for new users; finalize consistent font and icon sizes.
+
+## Client Meeting #9 – Oct 20, 2025
+* Reviewed updated UI components and authentication polish (commit #51).
+* Stakeholder approved visual improvements and smoother transitions between screens.
+* Began discussion on preparing for final demo and scalability testing.
+* Action: Conduct small-scale performance tests, fix minor navigation bugs, and finalize app presentation.
+
+
 ---
 
 # TA Meeting Minutes
@@ -69,6 +88,21 @@
 * Pipelines demonstrated using GitHub Actions for CI/CD, including linting, Expo Doctor, and type checking.
 * Received feedback to update the wiki with testing and usage documentation.
 * Action: Improve documentation, finalize features, and prepare final presentation slides.
+
+## TA Meeting #4 – Sep 8, 2025
+* Reviewed app after summer break; discussed fixing issues caused by new Expo version.
+* TA recommended modernizing UI and improving consistency across pages.
+* Action: Prioritize UI polish and branding improvements before adding new features.
+
+## TA Meeting #5 – Sep 29, 2025
+* Demoed redesigned forms, filters, and top menu bar (COM-73, COM-79).
+* TA was satisfied with progress; advised adding QA steps for different device sizes.
+* Action: Add responsive layout tests and ensure all screens handle iOS/Android differences gracefully.
+
+## TA Meeting #6 – Oct 20, 2025
+* Walked through new color theme, authentication flow, and welcome page.
+* Discussed long-term maintainability and modular code structure.
+* Action: Refactor repeated UI logic into reusable components and finalize documentation updates.
 
 ---
 
@@ -112,3 +146,20 @@
 * Have to fix app (new expo version)
 * Update UI to be more modern and consistent 
 * Make the app feel more branded (sign up page)
+
+## Team Meeting #7 – Sep 19, 2025
+* Fixed broken pins and map interactions (COM-71, #30).
+* Implemented new Forums and Details pages (COM-73, #33).
+* Improved add-item functionality and layout consistency.
+* Action: Refine filter bar design and integrate new settings UI.
+
+## Team Meeting #8 – Oct 3, 2025
+* Finalized authentication flow and implemented Welcome page (COM-92, #44).
+* Standardized color usage across the project (#46–#47).
+* Cleaned up redundant code and organized components.
+* Action: Run UI/UX review, ensure accessibility (contrast, text size), and test on physical devices.
+
+## Team Meeting #9 – Oct 17, 2025
+* Reviewed CI/CD updates and package.json cleanup (#49–#50).
+* Discussed optimizing asset loading and testing new builds on Expo Go.
+* Action: Prepare for client presentation, run performance profiling, and finalize README with visual assets.
