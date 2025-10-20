@@ -96,13 +96,11 @@
 
 ## TA Meeting #5 – Sep 29, 2025
 * Demoed redesigned forms, filters, and top menu bar (COM-73, COM-79).
-* TA was satisfied with progress; advised adding QA steps for different device sizes.
-* Action: Add responsive layout tests and ensure all screens handle iOS/Android differences gracefully.
+* TA was satisfied with progress; advised adding QA for upcoming presentation.
+* Action: Add more testing in all areas of our app (unit and integration)
 
 ## TA Meeting #6 – Oct 20, 2025
-* Walked through new color theme, authentication flow, and welcome page.
-* Discussed long-term maintainability and modular code structure.
-* Action: Refactor repeated UI logic into reusable components and finalize documentation updates.
+* 
 
 ---
 
@@ -162,4 +160,6 @@
 ## Team Meeting #9 – Oct 17, 2025
 * Reviewed CI/CD updates and package.json cleanup (#49–#50).
 * Discussed optimizing asset loading and testing new builds on Expo Go.
-* Action: Prepare for client presentation, run performance profiling, and finalize README with visual assets.
+* look into deploying the app onto the App Store 
+* Continue work on notification feature (larger than previously expected)
+* Action: Prepare for QA presentation.
