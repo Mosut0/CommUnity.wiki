@@ -19,6 +19,18 @@ The following issues were resolved as part of our Jira tickets:
 - **COM-65** - Format project with Prettier  
 - **COM-66** - Add pins to map  
 - **COM-67** - Add Distance Viewer  
+- **COM-27** - Implement push notifications
+- **COM-30** - Added comprehensive test suite
+- **COM-71** - Add report details page
+- **COM-73** - Update forums page UI to match new design
+- **COM-75** - Implement report filtering functionality
+- **COM-76** - Updated Sign Up/Sign In Page and Filter Bar UI
+- **COM-78** - Brought down top menu bar
+- **COM-79** - Updated Settings UI
+- **COM-80** - Unselect pin after clicking off of it
+- **COM-81** - Extract marker constants for better code organization
+- **COM-92** - Implement Welcome Page
+- **COM-103** - Made images expandable
 
 These resolutions contributed to the app’s ability to support structured user reports, dynamic map interaction, and seamless form-based submissions.
 
