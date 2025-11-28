@@ -4,12 +4,11 @@
 
 ## Key Features
 
-- **Reporting lost items**
-- **Sharing local recommendations**
-- **Raising alerts for emergencies**
+- **Reporting lost/found items**
+- **Raising alerts for Hazard**
+- **Promoting Events**
 
-The application will be developed using **React Native** for cross-platform mobile development, with a backend powered by **Django** or **Node.js**, and **PostgreSQL** for database management. Real-time communication will be implemented through **WebSockets** or **Firebase**, and geolocation services will leverage the **Google Maps API** or **Mapbox**, all hosted on **AWS** or **Google Cloud** for scalability.
-
+The application will be developed using **React Native Expo** for cross-platform mobile development, with a backend powered by **Supabase** for database management and **react-native-maps* for Geolocation services.
 ---
 
 ## Team Members and Their Roles
@@ -65,16 +64,13 @@ The application will be developed using **React Native** for cross-platform mobi
 ### Non-Functional Requirements
 
 - **Real-Time Updates**  
-  Data synchronization using WebSockets or Supabase’s real-time features.
+  Data synchronization using Supabase’s real-time features.
 
 - **Data Storage**  
   Efficient and secure storage of user-generated content.
 
 - **Security**  
   Includes encrypted user data, secure authentication, and authorization.
-
-- **Scalability**  
-  Backend and infrastructure are cloud-hosted and horizontally scalable.
 
 ---
 
