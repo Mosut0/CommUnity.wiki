@@ -55,10 +55,25 @@
 * Action: Add tooltips or brief onboarding steps for new users; finalize consistent font and icon sizes.
 
 ## Client Meeting #9 – Oct 20, 2025
-* Reviewed updated UI components and authentication polish (commit #51).
+* Reviewed updated UI components and authentication polish.
 * Stakeholder approved visual improvements and smoother transitions between screens.
 * Began discussion on preparing for final demo and scalability testing.
 * Action: Conduct small-scale performance tests, fix minor navigation bugs
+
+## Client Meeting #10 – Nov 17, 2025
+* Demonstrated new pin detail view functionality and update/delete features (COM-81).
+* Showed refactored reports functionality with improved code organization.
+* Client requested better visual feedback when interacting with pins on the map.
+* Discussed push notification implementation and user preferences.
+* Action: Continue work on notification system, test pin interaction improvements across devices.
+
+## Client Meeting #11 – Nov 27, 2025
+* Showcased moderation and pin reporting feature for community safety (COM-103).
+* Demonstrated expandable images functionality for better user experience.
+* Client praised the moderation tools as critical for platform integrity.
+* Discussed app configuration updates and final UI component enhancements.
+* Reviewed overall progress and timeline for final presentation.
+* Action: Polish remaining UI elements, finalize documentation.
 
 
 ---
