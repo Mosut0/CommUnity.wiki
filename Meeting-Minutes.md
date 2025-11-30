@@ -75,7 +75,6 @@
 * Reviewed overall progress and timeline for final presentation.
 * Action: Polish remaining UI elements, finalize documentation.
 
-
 ---
 
 # TA Meeting Minutes
@@ -115,7 +114,26 @@
 * Action: Add more testing in all areas of our app (unit and integration)
 
 ## TA Meeting #6 – Oct 20, 2025
-* 
+* Presented comprehensive unit test suite implementation (COM-30).
+* Demonstrated pin interaction improvements and marker constant extraction.
+* TA reviewed test coverage and suggested adding integration tests for critical user flows.
+* Discussed midterm demo requirements and presentation structure.
+* Action: Expand test coverage to include integration tests, update project wiki with testing documentation, begin preparing midterm presentation materials.
+
+## TA Meeting #7 – Nov 3, 2025
+* Showcased end-to-end testing suite and automated test pipeline.
+* Demonstrated report refactoring and category updates from "safety" to "hazard".
+* TA emphasized documenting architectural decisions and refactoring rationale in final report.
+* Reviewed individual contribution tracking for peer evaluations.
+* Action: Document testing strategy and refactoring decisions in wiki, ensure all team members update contribution logs, continue e2e test expansion.
+
+## TA Meeting #8 – Nov 17, 2025
+* Final meeting before presentation; demonstrated moderation features and expandable images.
+* Reviewed complete feature set including pin reporting, update/delete functionality.
+* TA confirmed project meets all course requirements and deliverables checklist.
+* Discussed final presentation structure: demo flow, technical challenges section, and Q&A preparation.
+* Provided feedback on final report draft and suggested highlighting scalability considerations.
+* Action: Finalize presentation slides, complete final report with TA feedback incorporated, practice full demo run-through, submit all required deliverables.
 
 ---
 
