@@ -114,26 +114,22 @@
 * Action: Add more testing in all areas of our app (unit and integration)
 
 ## TA Meeting #6 – Oct 20, 2025
-* Presented comprehensive unit test suite implementation (COM-30).
-* Demonstrated pin interaction improvements and marker constant extraction.
-* TA reviewed test coverage and suggested adding integration tests for critical user flows.
-* Discussed midterm demo requirements and presentation structure.
-* Action: Expand test coverage to include integration tests, update project wiki with testing documentation, begin preparing midterm presentation materials.
+* Presented welcome page implementation and onboarding flow (COM-92).
+* Demonstrated pin selection improvements - unselecting when clicking off pins (COM-80).
+* TA reviewed marker constant extraction for better code organization (COM-81).
+* Action: Continue refactoring efforts, add more comprehensive tests, document in wiki.
 
 ## TA Meeting #7 – Nov 3, 2025
-* Showcased end-to-end testing suite and automated test pipeline.
-* Demonstrated report refactoring and category updates from "safety" to "hazard".
-* TA emphasized documenting architectural decisions and refactoring rationale in final report.
-* Reviewed individual contribution tracking for peer evaluations.
-* Action: Document testing strategy and refactoring decisions in wiki, ensure all team members update contribution logs, continue e2e test expansion.
+* Showcased report refactoring with improved data structure and pin details functionality.
+* Demonstrated update and delete features for user-created pins.
+* Demonstrated notification feature
+* TA emphasized need for more up to date documentation
+* Action: Continue last few bug tickets and update wiki
 
 ## TA Meeting #8 – Nov 17, 2025
-* Final meeting before presentation; demonstrated moderation features and expandable images.
-* Reviewed complete feature set including pin reporting, update/delete functionality.
-* TA confirmed project meets all course requirements and deliverables checklist.
-* Discussed final presentation structure: demo flow, technical challenges section, and Q&A preparation.
-* Provided feedback on final report draft and suggested highlighting scalability considerations.
-* Action: Finalize presentation slides, complete final report with TA feedback incorporated, practice full demo run-through, submit all required deliverables.
+* Final meeting before presentation; demonstrated moderation and pin reporting system.
+* Discussed final presentation structure and recommended emphasizing testing methodology. Discussed progress on publishing app
+* Action: Finalize presentation highlighting testing and moderation features, push app to the google play store (App Store in the near future)
 
 ---
 
@@ -196,3 +192,25 @@
 * look into deploying the app onto the App Store 
 * Continue work on notification feature (larger than previously expected)
 * Action: Prepare for QA presentation.
+
+## Team Meeting #10 – Oct 31, 2025
+* Successfully implemented push notifications system (COM-27, #54).
+* Completed comprehensive unit testing suite (COM-30, #52).
+* Demonstrated report pin details button and refactored reports functionality (#55–#56).
+* Added update and delete features for user-created pins (#57).
+* Action: Expand test coverage with integration tests, begin planning e2e testing strategy.
+
+## Team Meeting #11 – Nov 14, 2025
+* Implemented end-to-end testing framework and initial test cases (#53).
+* Completed category refactoring from "safety" to "hazard" for clearer terminology (#59).
+* Enhanced authentication flow and updated UI components (#60).
+* Discussed deployment strategy and scalability concerns for final presentation.
+* Action: Continue e2e test expansion, document testing methodology, prepare moderation feature implementation.
+
+## Team Meeting #12 – Nov 28, 2025
+* Finalized moderation and pin reporting feature for content safety (#61).
+* Implemented expandable images functionality for better UX (COM-103, #62).
+* Completed final app configuration updates and UI polish.
+* Conducted full app walkthrough and identified minor bug fixes needed.
+* Reviewed final presentation structure and assigned presentation roles.
+* Action: Fix remaining bugs, finalize presentation slides, complete final report documentation, practice demo presentation.
