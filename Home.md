@@ -8,7 +8,7 @@
 - **Raising alerts for Hazard**
 - **Promoting Events**
 
-The application is built using **React Native Expo** for cross-platform mobile development, with a backend powered by **Supabase** for database management.
+The application was built using **React Native Expo** for cross-platform mobile development, with a backend powered by **Supabase** for database management.
 ---
 
 ## Team Members and Their Roles
