@@ -101,7 +101,7 @@ The application was built using **React Native Expo** for cross-platform mobile 
 ### Hosting & Deployment
 
 - **Expo Go** for quick previewing and testing
-- **EAS Build** for generating installable apps (iOS/Android)# ## ### 
+- **EAS Build** for generating installable apps (iOS/Android)
 
 ---
 
@@ -119,7 +119,4 @@ The application was built using **React Native Expo** for cross-platform mobile 
 - **Project Management**: Jira
 - **CI/CD**: GitHub Actions
 
-### First Release Goals
 
-- Target a **beta launch within three months**.
-- Gather user feedback to iterate on features.
