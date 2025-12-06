@@ -8,7 +8,7 @@
 - **Raising alerts for Hazard**
 - **Promoting Events**
 
-The application will be developed using **React Native Expo** for cross-platform mobile development, with a backend powered by **Supabase** for database management and **react-native-maps* for Geolocation services.
+The application is built using **React Native Expo** for cross-platform mobile development, with a backend powered by **Supabase** for database management.
 ---
 
 ## Team Members and Their Roles
