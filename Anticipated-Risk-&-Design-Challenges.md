@@ -43,7 +43,6 @@ As we continue scaling and refining CommUnity, we’ve identified the following 
 ### Real-Time Updates at Scale
 Handling real-time location-based updates for potentially hundreds or thousands of users simultaneously is a major performance concern.
 - **Caching & Indexing**: Database queries are optimized with indexes, and frequent queries are cached where appropriate  
-- **Scalability**: Application will be deployed with horizontal scaling using AWS or Google Cloud services and load balancers
 
 ### Cross-Platform Compatibility
 React Native’s varying behavior across iOS and Android poses challenges in rendering maps, buttons, and forms uniformly.
