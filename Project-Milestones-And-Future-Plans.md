@@ -70,7 +70,6 @@ Looking ahead, the following features and improvements are planned:
 ### Deployment & Distribution
 
 - **App Store Publishing**: Prepare and publish the app on the Apple App Store
-- **Play Store Publishing**: Prepare and publish the app on Google Play Store
 - **Beta Testing Program**: Launch beta testing program for user feedback
 
 ### Additional Features
