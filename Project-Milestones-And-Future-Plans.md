@@ -17,23 +17,76 @@ In the first semester, we made significant strides towards completing the applic
      - **Forums**: Created a forum page to view reports.
      - **Live Pins**: Pins that update in real-time on the map based on user interactions.
 
-## Semester 2 Plan
+## Semester 2 Milestones
 
-Looking ahead to the second semester, we have several important goals to complete:
+### Completed Features
 
-1. **Adding Remaining Functionality**
-   - **Navigation**: Implement navigation within the app for a seamless user experience.
-   - **Group Tracking**: Implement group tracking features to monitor multiple users at once.
-   - **Customization Features**: Provide options for users to customize their experience within the app.
+- **Push Notifications System** (#54): Implemented real-time push notifications for nearby reports based on user location and preferences
+- **Comprehensive Testing Suite**:
+  - Unit Tests (#52): Added extensive unit tests for components, services, and utilities
+  - End-to-End Tests (#53): Implemented E2E tests using Detox for critical user flows
+- **Moderation & Content Management** (#61): 
+  - User moderation system with shadowbanning and strike system
+  - Report flagging functionality for inappropriate content
+- **Enhanced User Interface**:
+  - Welcome page implementation (#44)
+  - Updated Sign Up/Sign In pages with improved UI (#39)
+  - Forums page UI redesign (#31)
+  - Forms page UI updates (#37)
+  - Settings UI enhancements (#36)
+  - Filter bar UI improvements (#39)
+- **Image Features** (#62): Made images expandable for better user experience
+- **Distance & Location Features** (#38): 
+  - Distance unit preferences (km/miles)
+  - Distance conversion functionality
+- **Report Management**:
+  - Report details page (#33)
+  - Pin/unpin functionality for reports (#43, #56, #57)
+  - Report refactoring for improved functionality (#55)
+- **Authentication Enhancements** (#51): Improved authentication flow and UI components
+- **Code Quality Improvements**:
+  - Codebase cleanup (#49)
+  - Color system refactoring (#46, #47)
+  - Marker constants extraction (#40)
+  - GitHub workflows updates (#50)
+  - App configuration updates (#60)
+  - Category refactoring from 'safety' to 'hazard' (#59)
 
-2. **Writing Tests**
-   - Ensure the reliability of the application by adding various types of tests:
-     - **Unit Tests**: Testing individual components for correctness.
-     - **Integration Tests**: Ensuring that the system components work together as expected.
-     - **Regression Tests**: Checking that new changes don't break existing features.
+### Documentation
 
-3. **Finalizing Documentation**
-   - Documenting the application thoroughly, including setup instructions, features, and usage guides.
+- Comprehensive README with setup instructions
+- Code documentation and comments
+- Security policy documentation
 
-4. **Publishing to App Store / Play Store**
-   - Once all features are complete, we plan to publish the app on both the Apple App Store and Google Play Store for wider accessibility.
+## Future Plans
+
+Looking ahead, the following features and improvements are planned:
+
+### Feature Enhancements
+
+- **Group Tracking**: Implement group tracking features to monitor multiple users simultaneously
+- **Advanced Customization**: Provide more options for users to customize their app experience
+- **Enhanced Navigation**: Further improvements to in-app navigation for seamless user experience
+- **Performance Optimization**: Optimize app performance and reduce load times
+- **Accessibility Improvements**: Enhance app accessibility features for better inclusivity
+
+### Testing & Quality
+
+- **Integration Tests**: Expand integration testing to ensure system components work together seamlessly
+- **Regression Testing**: Implement automated regression testing to prevent breaking changes
+- **Performance Testing**: Add performance benchmarks and load testing
+- **Accessibility Testing**: Ensure the app meets accessibility standards
+
+### Deployment & Distribution
+
+- **App Store Publishing**: Prepare and publish the app on the Apple App Store
+- **Play Store Publishing**: Prepare and publish the app on Google Play Store
+- **Beta Testing Program**: Launch beta testing program for user feedback
+- **Production Deployment**: Finalize production environment setup and deployment
+
+### Additional Features
+
+- **Analytics Integration**: Add analytics to track user engagement and app usage
+- **Social Features**: Consider adding social sharing and community features
+- **Multi-language Support**: Add internationalization for multiple languages
+- **Offline Functionality**: Implement offline mode for core features
